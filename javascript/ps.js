@@ -15,7 +15,7 @@ function OpenPNMR() {
     self.close()
 }
 function openMenu() {
-    window.open("/main.html")
+    window.open("/index.html")
     self.close()
 }
 function openPC() {
