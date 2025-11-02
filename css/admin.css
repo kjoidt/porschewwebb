@@ -1,0 +1,143 @@
+:root {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+
+.small {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+
+.btn-mini {
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid #ddd;
+}
+
+
+.btn-mini:hover {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+
+.danger {
+    background: #fff0f1;
+    color: #a11;
+    border-color: #f1c2c6;
+}
+
+
+.muted {
+    opacity: 0.85;
+}
+
+
+.search {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    font-size: 14px;
+    background: #fafafa;
+}
+
+
+.form-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.form-row input,
+.form-row select {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #e6e6e6;
+    font-size: 14px;
+}
+
+
+#lists {
+    min-height: 120px;
+}
+
+
+.list-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    border-bottom: 1px solid #f3f3f3;
+    align-items: flex-start;
+}
+
+
+.list-item img {
+    width: 160px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+.list-meta {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+
+.row-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.row-actions .btn-mini {
+    padding: 6px 10px;
+}
+
+
+@media (max-width: 900px) {
+    .admin-grid {
+        grid-template-columns: 1fr;
+        padding: 12px;
+    }
+
+    .list-item img {
+        width: 120px;
+        height: 72px;
+    }
+}
+
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #111;
+        --card: #141414;
+        --muted: #aaa;
+        --text: #eee;
+    }
+
+    body {
+        background: var(--bg);
+        color: var(--text);
+    }
+
+    .panel {
+        box-shadow: none;
+        border: 1px solid #222;
+    }
+
+    .search,
+    .form-row input {
+        background: #1b1b1b;
+        border-color: #2a2a2a;
+        color: var(--text);
+    }
+}
